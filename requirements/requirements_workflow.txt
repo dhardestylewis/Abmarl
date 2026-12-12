@@ -1,5 +1,5 @@
 matplotlib
-ray[rllib]==2.9.3
+ray[rllib]==2.57.0
 open-spiel
 torch
 tensorboard
